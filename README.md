@@ -19,7 +19,7 @@ Heimdall is the name of the Hubot we run when working locally on Hubot.
 Heimdall can be summoned by name (`@Heimdall`) or via his alias (`?`).
 
 This allows us to run both production and development Hubots at the same time
-using the Flowdock adapter, and clearly differeniate which robot we are calling.
+using the Flowdock adapter, and clearly differentiate which robot we are calling.
 (Note that both robots will reply to `robot.hear` commands since those don't
 require a direct invocation of the robot).
 
